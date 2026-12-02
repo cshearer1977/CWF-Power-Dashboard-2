@@ -97,7 +97,7 @@ Pakistan,PAK,Wind,2020,2.89,Ember
 Pakistan,PAK,Wind,2021,3.74,Ember
 Pakistan,PAK,Wind,2022,4.34,Ember
 Pakistan,PAK,Wind,2023,4.05,Ember
-Pakistan,PAK,Wind,2024,3.17,Ember
+Pakistan,PAK,Wind,2024,3.14,Ember
 Pakistan,PAK,Wind,2025,3.74,Ember
 Pakistan,PAK,Hydro,2016,32.18,Ember
 Pakistan,PAK,Hydro,2017,27.92,Ember
@@ -106,9 +106,9 @@ Pakistan,PAK,Hydro,2019,33.58,Ember
 Pakistan,PAK,Hydro,2020,33.57,Ember
 Pakistan,PAK,Hydro,2021,33.13,Ember
 Pakistan,PAK,Hydro,2022,34.67,Ember
-Pakistan,PAK,Hydro,2023,37.99,Ember
-Pakistan,PAK,Hydro,2024,38.36,Ember
-Pakistan,PAK,Hydro,2025,39.44,Ember
+Pakistan,PAK,Hydro,2023,37.97,Ember
+Pakistan,PAK,Hydro,2024,38.32,Ember
+Pakistan,PAK,Hydro,2025,39.42,Ember
 Pakistan,PAK,Bioenergy,2016,1.66,Ember
 Pakistan,PAK,Bioenergy,2017,1.7,Ember
 Pakistan,PAK,Bioenergy,2018,1.71,Ember
@@ -116,9 +116,9 @@ Pakistan,PAK,Bioenergy,2019,1.71,Ember
 Pakistan,PAK,Bioenergy,2020,0.64,Ember
 Pakistan,PAK,Bioenergy,2021,0.77,Ember
 Pakistan,PAK,Bioenergy,2022,0.84,Ember
-Pakistan,PAK,Bioenergy,2023,0.7,Ember
-Pakistan,PAK,Bioenergy,2024,0.75,Ember
-Pakistan,PAK,Bioenergy,2025,0.6,Ember
+Pakistan,PAK,Bioenergy,2023,0.71,Ember
+Pakistan,PAK,Bioenergy,2024,0.74,Ember
+Pakistan,PAK,Bioenergy,2025,0.59,Ember
 Pakistan,PAK,Nuclear,2016,5.44,Ember
 Pakistan,PAK,Nuclear,2017,8.11,Ember
 Pakistan,PAK,Nuclear,2018,9.29,Ember
@@ -126,9 +126,9 @@ Pakistan,PAK,Nuclear,2019,9.07,Ember
 Pakistan,PAK,Nuclear,2020,10.08,Ember
 Pakistan,PAK,Nuclear,2021,14.26,Ember
 Pakistan,PAK,Nuclear,2022,22.57,Ember
-Pakistan,PAK,Nuclear,2023,22.73,Ember
-Pakistan,PAK,Nuclear,2024,23.17,Ember
-Pakistan,PAK,Nuclear,2025,24.0,Ember
+Pakistan,PAK,Nuclear,2023,22.72,Ember
+Pakistan,PAK,Nuclear,2024,23.15,Ember
+Pakistan,PAK,Nuclear,2025,23.98,Ember
 Pakistan,PAK,Gas,2016,41.43,Ember
 Pakistan,PAK,Gas,2017,49.2,Ember
 Pakistan,PAK,Gas,2018,57.44,Ember
@@ -136,9 +136,9 @@ Pakistan,PAK,Gas,2019,46.02,Ember
 Pakistan,PAK,Gas,2020,47.75,Ember
 Pakistan,PAK,Gas,2021,49.07,Ember
 Pakistan,PAK,Gas,2022,45.27,Ember
-Pakistan,PAK,Gas,2023,43.8,Ember
+Pakistan,PAK,Gas,2023,43.82,Ember
 Pakistan,PAK,Gas,2024,42.27,Ember
-Pakistan,PAK,Gas,2025,39.34,Ember
+Pakistan,PAK,Gas,2025,39.35,Ember
 Pakistan,PAK,Coal,2016,0.62,Ember
 Pakistan,PAK,Coal,2017,10.91,Ember
 Pakistan,PAK,Coal,2018,15.77,Ember
@@ -146,7 +146,7 @@ Pakistan,PAK,Coal,2019,25.86,Ember
 Pakistan,PAK,Coal,2020,26.7,Ember
 Pakistan,PAK,Coal,2021,26.73,Ember
 Pakistan,PAK,Coal,2022,23.33,Ember
-Pakistan,PAK,Coal,2023,22.28,Ember
+Pakistan,PAK,Coal,2023,22.3,Ember
 Pakistan,PAK,Coal,2024,20.2,Ember
 Pakistan,PAK,Coal,2025,24.75,Ember
 Pakistan,PAK,Other fossil,2016,39.56,Ember
@@ -156,9 +156,9 @@ Pakistan,PAK,Other fossil,2019,13.24,Ember
 Pakistan,PAK,Other fossil,2020,9.84,Ember
 Pakistan,PAK,Other fossil,2021,14.83,Ember
 Pakistan,PAK,Other fossil,2022,13.27,Ember
-Pakistan,PAK,Other fossil,2023,5.11,Ember
-Pakistan,PAK,Other fossil,2024,3.26,Ember
-Pakistan,PAK,Other fossil,2025,2.59,Ember
+Pakistan,PAK,Other fossil,2023,5.12,Ember
+Pakistan,PAK,Other fossil,2024,3.27,Ember
+Pakistan,PAK,Other fossil,2025,2.6,Ember
 Philippines,PHL,Solar,2016,1.1,Ember
 Philippines,PHL,Solar,2017,1.26,Ember
 Philippines,PHL,Solar,2018,1.37,Ember

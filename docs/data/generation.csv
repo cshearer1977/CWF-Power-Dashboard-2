@@ -516,7 +516,7 @@ Colombia,COL,Bioenergy,2019,1.57,Ember
 Colombia,COL,Bioenergy,2020,2.15,Ember
 Colombia,COL,Bioenergy,2021,2.24,Ember
 Colombia,COL,Bioenergy,2022,2.18,Ember
-Colombia,COL,Bioenergy,2023,0.954,Climate TRACE
+Colombia,COL,Bioenergy,2023,0.994,Climate TRACE
 Colombia,COL,Bioenergy,2024,2.22,Ember
 Colombia,COL,Bioenergy,2025,2.33,Ember
 Colombia,COL,Other renewables,2016,0.0,Ember
@@ -802,7 +802,7 @@ Ghana,GHA,Gas,2021,13.8,Ember
 Ghana,GHA,Gas,2022,14.23,Ember
 Ghana,GHA,Gas,2023,14.39,Ember
 Ghana,GHA,Gas,2024,14.91,Ember
-Ghana,GHA,Gas,2025,13.67,Climate TRACE
+Ghana,GHA,Gas,2025,14.079,Climate TRACE
 Ghana,GHA,Coal,2016,0.0,Ember
 Ghana,GHA,Coal,2017,0.0,Ember
 Ghana,GHA,Coal,2018,0.0,Ember
@@ -821,7 +821,7 @@ Ghana,GHA,Other fossil,2021,0.6,Ember
 Ghana,GHA,Other fossil,2022,0.62,Ember
 Ghana,GHA,Other fossil,2023,0.55,Ember
 Ghana,GHA,Other fossil,2024,0.57,Ember
-Ghana,GHA,Other fossil,2025,0.176,Climate TRACE
+Ghana,GHA,Other fossil,2025,0.235,Climate TRACE
 Kenya,KEN,Solar,2016,0.06,Ember
 Kenya,KEN,Solar,2017,0.07,Ember
 Kenya,KEN,Solar,2018,0.09,Ember
@@ -1076,7 +1076,7 @@ Senegal,SEN,Coal,2021,0.4,Ember
 Senegal,SEN,Coal,2022,0.47,Ember
 Senegal,SEN,Coal,2023,0.09,Ember
 Senegal,SEN,Coal,2024,0.1,Ember
-Senegal,SEN,Coal,2025,0.433,Climate TRACE
+Senegal,SEN,Coal,2025,0.096,Climate TRACE
 Senegal,SEN,Other fossil,2016,3.88,Ember
 Senegal,SEN,Other fossil,2017,3.82,Ember
 Senegal,SEN,Other fossil,2018,3.71,Ember
@@ -1086,7 +1086,7 @@ Senegal,SEN,Other fossil,2021,4.89,Ember
 Senegal,SEN,Other fossil,2022,5.26,Ember
 Senegal,SEN,Other fossil,2023,6.7,Ember
 Senegal,SEN,Other fossil,2024,6.0,Ember
-Senegal,SEN,Other fossil,2025,3.589,Climate TRACE
+Senegal,SEN,Other fossil,2025,3.864,Climate TRACE
 South Africa,ZAF,Solar,2016,3.01,Ember
 South Africa,ZAF,Solar,2017,3.94,Ember
 South Africa,ZAF,Solar,2018,4.54,Ember
@@ -1231,7 +1231,7 @@ Tanzania,TZA,Gas,2021,5.36,Ember
 Tanzania,TZA,Gas,2022,6.68,Ember
 Tanzania,TZA,Gas,2023,7.38,Ember
 Tanzania,TZA,Gas,2024,5.55,Ember
-Tanzania,TZA,Gas,2025,6.79,Climate TRACE
+Tanzania,TZA,Gas,2025,5.24,Climate TRACE
 Tanzania,TZA,Coal,2016,0.0,Ember
 Tanzania,TZA,Coal,2017,0.0,Ember
 Tanzania,TZA,Coal,2018,0.0,Ember
@@ -1251,4 +1251,4 @@ Tanzania,TZA,Other fossil,2021,0.1,Ember
 Tanzania,TZA,Other fossil,2022,0.02,Ember
 Tanzania,TZA,Other fossil,2023,0.39,Ember
 Tanzania,TZA,Other fossil,2024,0.38,Ember
-Tanzania,TZA,Other fossil,2025,0.024,Climate TRACE
+Tanzania,TZA,Other fossil,2025,0.168,Climate TRACE
